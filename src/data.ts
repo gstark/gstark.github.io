@@ -1,6 +1,7 @@
-import { Archive, Atom, Binary, Bird, Bot, Boxes, Braces, Bug, Camera, Clapperboard, Coffee, Gauge, Gem, GitBranch, Grid3x3, InfinityIcon, ListChecks, ListFilter, Lock, MailSearch, OctagonPause, Package, Palette, Printer, Repeat, Route, ShieldCheck, SquareTerminal, Stamp, StickyNote, Users, WandSparkles, Waypoints, Workflow, type LucideIcon } from 'lucide-react'
+import { Archive, Atom, Binary, Bird, Bot, Boxes, Braces, Bug, Camera, Clapperboard, Coffee, Gauge, Gem, GitBranch, Globe, Grid3x3, InfinityIcon, ListChecks, ListFilter, Lock, MailSearch, OctagonPause, Package, Palette, Printer, Repeat, Route, ShieldCheck, SquareTerminal, Stamp, StickyNote, Users, WandSparkles, Waypoints, Workflow, type LucideIcon } from 'lucide-react'
 import { aStar } from './projects/a-star.ts'
 import { agentManager } from './projects/agent-manager.ts'
+import { autoweb } from './projects/autoweb.ts'
 import { bambu3mf } from './projects/bambu3mf.ts'
 import { decentJob } from './projects/decent-job.ts'
 import { kallax } from './projects/kallax.ts'
@@ -93,6 +94,16 @@ export const profile = {
 }
 
 export const featured: FeaturedProject[] = [
+  {
+    name: 'autoweb',
+    repo: 'autoweb',
+    slug: 'autoweb',
+    page: autoweb,
+    icon: Globe,
+    language: 'Swift',
+    description:
+      'A Chromium browser for coding agents on macOS that never steals focus. Parallel workspaces, a live Dashboard, 1Password Ask Bar handoff, Playwright over CDP, MV3 extensions, and a Tailscale bridge for Linux VMs.',
+  },
   {
     name: 'Lookout',
     repo: 'lookout',
