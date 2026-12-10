@@ -1,4 +1,4 @@
-import { Archive, Atom, Binary, Bird, Bot, Boxes, Braces, Bug, Camera, Clapperboard, Coffee, Gauge, Gem, GitBranch, Globe, Grid3x3, InfinityIcon, ListChecks, ListFilter, Lock, MailSearch, OctagonPause, Package, Palette, Printer, Repeat, Route, ShieldCheck, SquareTerminal, Stamp, StickyNote, Users, WandSparkles, Waypoints, Workflow, type LucideIcon } from 'lucide-react'
+import { Archive, Atom, Binary, Bird, Bot, Boxes, Braces, Bug, Camera, Clapperboard, Coffee, Gauge, Gem, GitBranch, Globe, Grid3x3, InfinityIcon, ListChecks, ListFilter, Lock, MailSearch, OctagonPause, Package, Palette, Printer, Repeat, Route, ShieldCheck, SquareTerminal, Stamp, StickyNote, Tag, Users, WandSparkles, Waypoints, Workflow, type LucideIcon } from 'lucide-react'
 import { aStar } from './projects/a-star.ts'
 import { agentManager } from './projects/agent-manager.ts'
 import { autoweb } from './projects/autoweb.ts'
@@ -7,6 +7,7 @@ import { decentJob } from './projects/decent-job.ts'
 import { kallax } from './projects/kallax.ts'
 import { lookout } from './projects/lookout.ts'
 import { networkStatusFilters } from './projects/network-status-filters.ts'
+import { niimbotCli } from './projects/niimbot-cli.ts'
 import { perch } from './projects/perch.ts'
 import { pietTicTacToe } from './projects/piet-tic-tac-toe.ts'
 import { posterize } from './projects/posterize.ts'
@@ -94,6 +95,16 @@ export const profile = {
 }
 
 export const featured: FeaturedProject[] = [
+  {
+    name: 'niimbot-cli',
+    repo: 'niimbot-cli',
+    slug: 'niimbot-cli',
+    page: niimbotCli,
+    icon: Tag,
+    language: 'JavaScript',
+    description:
+      'CLI tool that sends text directly to a NiiMBOT D110 over Bluetooth Low Energy. Renders 1-bit labels with automatic balanced line wrapping, dry-run previews, and filtered BLE discovery.',
+  },
   {
     name: 'autoweb',
     repo: 'autoweb',
